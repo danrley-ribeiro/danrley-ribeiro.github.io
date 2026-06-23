@@ -229,3 +229,25 @@ document.addEventListener('mousemove', (e) => {
         blob2.style.transform = `translate(-${x * 30}px, -${y * 30}px)`;
     }
 });
+
+// --- Photo Modal ---
+const photoModal = document.getElementById('photo-modal');
+const openModalBtn = document.getElementById('open-photo-modal');
+const closeModalBtn = document.getElementById('close-photo-modal');
+
+if (openModalBtn && photoModal && closeModalBtn) {
+    openModalBtn.addEventListener('click', () => {
+        photoModal.classList.add('show');
+    });
+
+    closeModalBtn.addEventListener('click', () => {
+        photoModal.classList.remove('show');
+    });
+
+    // Close modal when clicking outside the image
+    photoModal.addEventListener('click', (e) => {
+        if (e.target === photoModal) {
+            photoModal.classList.remove('show');
+        }
+    });
+}
