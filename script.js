@@ -65,7 +65,7 @@ const translations = {
         soft2: "Resolução de problemas",
         soft3: "Curiosidade",
         soft4: "Flexibilidade",
-        footer: "&copy; 2026 Danrley Moreira Ribeiro. Desenvolvido com dedicação."
+        footer: "&copy; 2026 Danrley Moreira Ribeiro."
     },
     en: {
         title: "Danrley Ribeiro | Developer & Data Analyst",
@@ -105,7 +105,7 @@ const translations = {
         soft2: "Problem Solving",
         soft3: "Curiosity",
         soft4: "Flexibility",
-        footer: "&copy; 2026 Danrley Moreira Ribeiro. Developed with dedication."
+        footer: "&copy; 2026 Danrley Moreira Ribeiro."
     },
     de: {
         title: "Danrley Ribeiro | Entwickler & Datenanalyst",
@@ -145,7 +145,7 @@ const translations = {
         soft2: "Problemlösung",
         soft3: "Neugierde",
         soft4: "Flexibilität",
-        footer: "&copy; 2026 Danrley Moreira Ribeiro. Mit Hingabe entwickelt."
+        footer: "&copy; 2026 Danrley Moreira Ribeiro."
     }
 };
 
