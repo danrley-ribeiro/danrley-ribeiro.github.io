@@ -9,7 +9,7 @@ const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matc
 const setTheme = (theme) => {
     document.documentElement.setAttribute('data-theme', theme);
     localStorage.setItem('theme', theme);
-    themeIcon.textContent = theme === 'light' ? '☀️' : '🌙';
+    themeIcon.className = theme === 'light' ? 'ph ph-sun theme-icon' : 'ph ph-moon theme-icon';
 };
 
 // Initialize theme
