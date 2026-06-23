@@ -149,16 +149,21 @@ nav a:hover {
 }
 
 .glass-select {
-    background: var(--glass-bg);
+    background: var(--bg-color); /* better contrast */
     color: var(--text-primary);
-    border: 1px solid var(--glass-border);
-    padding: 0.4rem 0.8rem;
-    border-radius: 8px;
+    border: 1px solid var(--accent-1); /* colored border */
+    padding: 0.3rem 0.6rem; /* smaller padding */
+    border-radius: 6px; /* slightly smaller radius */
     font-family: var(--font-main);
     font-weight: 600;
+    font-size: 0.85rem; /* smaller text */
     cursor: pointer;
-    backdrop-filter: blur(5px);
     outline: none;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.glass-select:hover {
+    border-color: var(--accent-2);
 }
 
 .icon-btn {
@@ -421,11 +426,11 @@ main {
 /* Footer */
 footer {
     text-align: center;
-    padding: 3rem 0;
+    padding: 1.5rem 0; /* reduced from 3rem */
     border-top: 1px solid var(--glass-border);
-    margin-top: 4rem;
+    margin-top: 2rem; /* reduced from 4rem */
     color: var(--text-secondary);
-    font-size: 0.9rem;
+    font-size: 0.8rem; /* reduced from 0.9rem */
 }
 
 /* Animations */
